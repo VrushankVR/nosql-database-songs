@@ -1,6 +1,7 @@
-# NoSQL Music Store — DynamoDB vs MongoDB vs Cassandra
+# NoSQL Database Comparison — DynamoDB, MongoDB Atlas & Amazon Keyspaces
 
-A hands-on comparison of three NoSQL databases using a **Music Store** dataset.  
+A hands-on comparison of three NoSQL database systems using a **Music Store** dataset.  
+Each system is evaluated across architecture, data modeling, query language, and supported data types.  
 Implemented as part of ENTS649B (Cloud Computing) at the University of Maryland.
 
 ---
@@ -102,7 +103,9 @@ pip install -r requirements.txt
 
 ### Recommendation for Music Store
 
-For this use case, **MongoDB** is the best fit due to its schema flexibility and ease of querying by any field. **DynamoDB** is a strong alternative for serverless or high-traffic AWS applications. **Cassandra** is overkill at this scale but excels when storing billions of records across many nodes.
+- **MongoDB Atlas** — best fit for this use case due to schema flexibility and ease of querying by any field.
+- **DynamoDB** — best for serverless, AWS-native, or high-throughput key-value lookup applications.
+- **Cassandra / Keyspaces** — best for large-scale distributed systems with heavy write workloads; overkill at this dataset size.
 
 ---
 
